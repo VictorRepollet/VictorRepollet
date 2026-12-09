@@ -1,36 +1,29 @@
-<!-- ═══════════════ CABECERA ═══════════════ -->
+<!-- ═══════════════ CABECERA PIXEL ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Víctor%20Repollet&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20Web%20en%20formación&descAlignY=58&descSize=22" width="100%" alt="Cabecera"/>
+<img src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/main/assets/banner.svg" width="100%" alt="Víctor Repollet — Estudiante de DAW"/>
 
 <a href="https://github.com/VictorRepollet">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=4FC3F7&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+%C2%A1Hola%21+Soy+V%C3%ADctor;%F0%9F%8E%93+Estudiante+de+2%C2%BA+de+DAW;%F0%9F%96%A5%EF%B8%8F+T%C3%A9cnico+en+SMR;%E2%98%95+Java+%C2%B7+%E2%9A%A1+JavaScript+%C2%B7+%F0%9F%90%98+PHP;%F0%9F%9A%80+Construyendo+mi+portfolio+profesional" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=4FC3F7&center=true&vCenter=true&width=860&height=50&lines=%C2%A1Hola%2C+soy+V%C3%ADctor!;Estudiante+de+2%C2%BA+de+DAW;T%C3%A9cnico+en+SMR;Java+%7C+JavaScript+%7C+PHP;Subiendo+de+nivel+cada+d%C3%ADa" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Seguidores](https://img.shields.io/github/followers/VictorRepollet?style=for-the-badge&logo=github&color=4FC3F7&labelColor=0f2027)
-![Repos](https://img.shields.io/badge/Repositorios-5-4FC3F7?style=for-the-badge&logo=git&logoColor=white&labelColor=0f2027)
-![Estado](https://img.shields.io/badge/Estado-Aprendiendo-2ea44f?style=for-the-badge&labelColor=0f2027)
-![Visitas](https://komarev.com/ghpvc/?username=VictorRepollet&style=for-the-badge&color=4FC3F7&label=VISITAS&labelColor=0f2027)
-
-<br/>
+![Seguidores](https://img.shields.io/github/followers/VictorRepollet?style=for-the-badge&logo=github&color=4FC3F7&labelColor=0b1026)
+![Repos](https://img.shields.io/badge/Repositorios-5-4FC3F7?style=for-the-badge&logo=git&logoColor=white&labelColor=0b1026)
+![Estado](https://img.shields.io/badge/Estado-Aprendiendo-2ea44f?style=for-the-badge&labelColor=0b1026)
+![Visitas](https://komarev.com/ghpvc/?username=VictorRepollet&style=for-the-badge&color=4FC3F7&label=VISITAS&labelColor=0b1026)
 
 <a href="mailto:vicrepcum@gmail.com"><img src="https://img.shields.io/badge/Contactar-vicrepcum@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/VictorRepollet?tab=repositories"><img src="https://img.shields.io/badge/Ver_repositorios-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-</div>
+<br/><br/>
 
-<br/>
-
-<!-- ═══════════════ NAVEGACIÓN ═══════════════ -->
-<div align="center">
-
-[🧑‍💻 Sobre mí](#-sobre-mí) · [🛠️ Tecnologías](#️-lenguajes-y-tecnologías) · [📚 Formación](#-formación) · [🚀 Proyectos](#-proyectos) · [🌱 Aprendiendo](#-actualmente-aprendiendo) · [🎯 Objetivo](#-objetivo) · [📫 Contacto](#-contacto)
+[🧑‍💻 Sobre mí](#-sobre-mí) · [🎮 Stats](#-player-stats) · [🛠️ Tecnologías](#️-lenguajes-y-tecnologías) · [📚 Formación](#-formación) · [🚀 Proyectos](#-proyectos) · [🗺️ Misiones](#️-quest-log) · [📈 GitHub](#-mis-estadísticas-de-github) · [📫 Contacto](#-contacto)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/main/assets/divider.svg" width="100%" alt=""/>
 
 ## 🧑‍💻 Sobre mí
 
@@ -58,7 +51,7 @@ const victor = {
   web: ["HTML", "CSS"],
   herramientas: ["Git", "IntelliJ", "VS Code"],
   aprendiendo: "PHP & Backend",
-  motivacion: "∞"
+  nivelDeGanas: Infinity
 };
 ```
 
@@ -67,7 +60,7 @@ const victor = {
 </table>
 
 <details>
-<summary><b>👆 Pulsa para ver más detalles sobre mi experiencia</b></summary>
+<summary><b>👆 Pulsa para ver más sobre mi experiencia</b></summary>
 <br/>
 
 Tengo experiencia trabajando con **Java** y **JavaScript**, además de conocimientos de **HTML y CSS**. Actualmente estoy empezando a trabajar con **PHP** para ampliar mis conocimientos en desarrollo backend.
@@ -75,6 +68,32 @@ Tengo experiencia trabajando con **Java** y **JavaScript**, además de conocimie
 También utilizo habitualmente **Git** para el control de versiones y herramientas como **IntelliJ IDEA** y **Visual Studio Code** para desarrollar mis proyectos.
 
 </details>
+
+<details>
+<summary><b>🎲 Pulsa para ver datos rápidos (modo ficha de personaje)</b></summary>
+<br/>
+
+| Atributo | Valor |
+|---|---|
+| 🧙 **Clase** | Desarrollador web en formación |
+| 🏫 **Ciclo actual** | DAW — 2º curso |
+| 🏅 **Ciclo completado** | SMR |
+| ⚔️ **Armas principales** | Java, JavaScript |
+| 🧪 **Habilidad en entrenamiento** | PHP |
+| 🎒 **Inventario** | Git, IntelliJ IDEA, VS Code |
+| 🤝 **Modo de juego** | Cooperativo (Git + Pull Requests) |
+
+</details>
+
+<img src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/main/assets/divider.svg" width="100%" alt=""/>
+
+## 🎮 Player Stats
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/main/assets/stats.svg" width="100%" alt="Player stats"/>
+</div>
+
+<sub>📝 Los niveles son orientativos: sirven para ver hacia dónde estoy creciendo.</sub>
 
 ---
 
@@ -103,19 +122,9 @@ También utilizo habitualmente **Git** para el control de versiones y herramient
   <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/></a>
 </p>
 
-<details>
-<summary><b>📊 Nivel de dominio (orientativo) — pulsa para desplegar</b></summary>
-<br/>
-
-| Tecnología | Nivel |
-|---|---|
-| ☕ Java | ![](https://geps.dev/progress/70?dangerouslySetInnerHTML=%7B%22color%22%3A%22ED8B00%22%7D) |
-| ⚡ JavaScript | ![](https://geps.dev/progress/70) |
-| 🌐 HTML / CSS | ![](https://geps.dev/progress/75) |
-| 🔀 Git | ![](https://geps.dev/progress/65) |
-| 🐘 PHP | ![](https://geps.dev/progress/30) |
-
-</details>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,php,html,css,git,idea,vscode&perline=8" alt="Skill icons"/>
+</div>
 
 ---
 
@@ -142,7 +151,19 @@ Formación en sistemas informáticos, redes, hardware, sistemas operativos y adm
 </tr>
 </table>
 
----
+<div align="center">
+
+```mermaid
+timeline
+    title Mi camino
+    SMR : Sistemas, redes y hardware : Finalizado
+    DAW 1 : Java y JavaScript : Juego ODS : Juego Memes 8M
+    DAW 2 : PHP y backend : Bases de datos : Portfolio profesional
+```
+
+</div>
+
+<img src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/main/assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Proyectos
 
@@ -231,6 +252,47 @@ El proyecto trabaja con diferentes formatos de datos y cuenta con una estructura
 
 ---
 
+## 🗺️ Quest Log
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ✅ Misiones completadas
+
+- [x] 🖥️ Completar **SMR**
+- [x] 🌍 Crear el juego **Feed the World (ODS)**
+- [x] 🎭 Crear el juego **Memes 8M** en Java
+- [x] 🔀 Trabajar en equipo con **Git y Pull Requests**
+- [x] 🦈 Logro de GitHub **Pull Shark**
+- [x] ⚡ Logro de GitHub **Quickdraw**
+
+</td>
+<td width="50%" valign="top">
+
+### ⚔️ Misiones en curso y próximas
+
+- [ ] 🎓 Terminar **2º de DAW**
+- [ ] 🐘 Dominar **PHP** y el desarrollo backend
+- [ ] 🗄️ Practicar con **bases de datos**
+- [ ] 🧩 Crear una aplicación web completa
+- [ ] 💼 Montar mi **portfolio profesional**
+
+</td>
+</tr>
+</table>
+
+<sub>📝 Las misiones próximas son ideas basadas en mis objetivos: edítalas cuando cambien tus planes.</sub>
+
+### 🏅 Logros desbloqueados
+
+<p>
+  <a href="https://github.com/VictorRepollet?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="90" alt="Pull Shark"/></a>
+  <a href="https://github.com/VictorRepollet?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="90" alt="Quickdraw"/></a>
+</p>
+
+---
+
 ## 🌱 Actualmente aprendiendo
 
 Actualmente estoy centrado en seguir mejorando mis conocimientos en:
@@ -245,7 +307,7 @@ Actualmente estoy centrado en seguir mejorando mis conocimientos en:
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/main/assets/divider.svg" width="100%" alt=""/>
 
 ## 📈 Mis estadísticas de GitHub
 
@@ -260,17 +322,20 @@ Actualmente estoy centrado en seguir mejorando mis conocimientos en:
 
 <br/>
 
+<img src="https://github-profile-trophy.vercel.app/?username=VictorRepollet&theme=tokyonight&no-frame=true&row=6&margin-w=8" alt="Trofeos"/>
+
+<br/>
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=VictorRepollet&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Actividad"/>
 
-</div>
+<br/>
 
-<!-- 🐍 Requiere el workflow snake.yml (incluido aparte). Si no lo activas, borra esta sección. -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/output/github-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/output/github-snake.svg" />
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/output/github-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/output/github-snake.svg" />
+</picture>
+
 </div>
 
 ---
@@ -280,6 +345,10 @@ Actualmente estoy centrado en seguir mejorando mis conocimientos en:
 > Seguir creciendo como desarrollador, adquirir experiencia mediante proyectos reales y continuar ampliando mis conocimientos en desarrollo de software y aplicaciones web.
 >
 > Mi objetivo es convertir todo lo aprendido durante **SMR y DAW** en proyectos que puedan formar parte de mi portfolio profesional.
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Frase del día"/>
+</div>
 
 ---
 
@@ -294,6 +363,6 @@ Actualmente estoy centrado en seguir mejorando mis conocimientos en:
 
 ⭐ **Gracias por visitar mi perfil** ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Pie"/>
+<img src="https://raw.githubusercontent.com/VictorRepollet/VictorRepollet/main/assets/footer.svg" width="100%" alt="Insert coin"/>
 
 </div>
